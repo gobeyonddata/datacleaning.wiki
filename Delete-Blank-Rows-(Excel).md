@@ -1,6 +1,6 @@
 ## How to delete blank rows?
 
-### Step 1. Home > Find & Replace > To go Special
+### Step 1. Home > Find & Select > To go Special
 
 ![image](https://user-images.githubusercontent.com/113945872/191129964-8b9586ad-e3af-48c8-bbfc-3ddff2cd9d26.png)
 
